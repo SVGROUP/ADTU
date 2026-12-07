@@ -1,8 +1,8 @@
 from atut_serv import start_serv
 from util.svlog import logs
 
-ver = "2026-11-25 03:23:34"
-ts = 1795577014
+ver = "2026-12-07 06:14:30"
+ts = 1796624070
 if __name__ == '__main__':
     logs.logger.info(f'下载转发端主程序启动，V1.0.1 ver={ver}')
     start_serv(ts)

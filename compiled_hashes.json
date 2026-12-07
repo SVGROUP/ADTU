@@ -24,7 +24,7 @@
     "x86_64::./operate_site/pterclub.py": "fcc75f62f27bbc7584928ad02f8325ac",
     "x86_64::./operate_site/hitpt.py": "f0f248a5bf49e793cfb5913015b3c48e",
     "x86_64::./operate_site/novahd.py": "8b239f18010aefe38089633c35103850",
-    "x86_64::./operate_site/luckpt.py": "71bd74144c8e15aa5e97198d122af5d5",
+    "x86_64::./operate_site/luckpt.py": "deae31972a9f39d3b9fe7117005c18aa",
     "x86_64::./operate_site/lemonhd.py": "447af08e141fed7e5a836d45f0c63266",
     "x86_64::./operate_site/ptsbao.py": "070ef747559045aa1c5fbdba99c6e27b",
     "x86_64::./operate_site/qingwapt.py": "55e89a90a88e20a590381e0638715a4a",
@@ -220,7 +220,7 @@
     "aarch64::./operate_site/pterclub.py": "fcc75f62f27bbc7584928ad02f8325ac",
     "aarch64::./operate_site/hitpt.py": "f0f248a5bf49e793cfb5913015b3c48e",
     "aarch64::./operate_site/novahd.py": "8b239f18010aefe38089633c35103850",
-    "aarch64::./operate_site/luckpt.py": "71bd74144c8e15aa5e97198d122af5d5",
+    "aarch64::./operate_site/luckpt.py": "deae31972a9f39d3b9fe7117005c18aa",
     "aarch64::./operate_site/lemonhd.py": "447af08e141fed7e5a836d45f0c63266",
     "aarch64::./operate_site/ptsbao.py": "070ef747559045aa1c5fbdba99c6e27b",
     "aarch64::./operate_site/qingwapt.py": "55e89a90a88e20a590381e0638715a4a",
@@ -511,7 +511,7 @@
     "aarch64::release/carpt.net.toml": "d5df3730cb5c6bf4be136f9a1d3eb7c6",
     "aarch64::release/index.css": "a29335960c48ff232271014feeeeda31",
     "aarch64::release/config.css": "374dfd7655b3f9b36690c62e4ad433a4",
-    "aarch64::release/compiled_hashes.json": "f919e96aced5264e6edeacc146e0c0ad",
+    "aarch64::release/compiled_hashes.json": "3fa7a9eae0c95824d230da47613cb74a",
     "aarch64::release/pt.eastgame.org.toml": "d5df3730cb5c6bf4be136f9a1d3eb7c6",
     "aarch64::release/cspt.top.toml": "d5df3730cb5c6bf4be136f9a1d3eb7c6",
     "aarch64::release/hdpt.xyz.toml": "d5df3730cb5c6bf4be136f9a1d3eb7c6",
@@ -537,7 +537,7 @@
     "aarch64::./operate_site/xdypt.py": "14d290ea0e958564fb099828ce43ff9c",
     "aarch64::model_config/site/xdypt.vip.toml": "0c83cb5477025145a8e512e67af5e08a",
     "aarch64::release/xdypt.vip.toml": "0c83cb5477025145a8e512e67af5e08a",
-    "aarch64::release/change_factory.cpython-313-x86_64-linux-gnu.so": "49ce35e0ae2e066403750be02a6d61a0"
+    "aarch64::release/luckpt.cpython-313-x86_64-linux-gnu.so": "903ed3797387516c250a553d31dfe92e"
   },
-  "last_git_commit": "ec9c1a42c4fb9aaf26f5d74f90f0f221ce0e10c5"
+  "last_git_commit": "08eccabe231167d5a670b7839a4341e3632209fb"
 }
